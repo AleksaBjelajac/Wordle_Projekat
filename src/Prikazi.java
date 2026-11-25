@@ -1,6 +1,6 @@
 
-public class Prikazi {
-	  String prikazi() {
-		return null;
-	}
+public interface Prikazi {
+	  String prikazi(); 
+		
+	
 }
